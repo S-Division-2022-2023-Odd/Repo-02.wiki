@@ -21,7 +21,8 @@
 
 
 # SELECTED DESIGN
-![WhatsApp Image 2022-12-27 at 13 30 44](https://user-images.githubusercontent.com/120085048/209633996-5dbb9dd4-7c32-49df-8fcc-6f262f28f6cf.jpg)
+![WhatsApp Image 2022-12-27 at 13 30 43](https://user-images.githubusercontent.com/120085048/209635914-21c12fe1-c3de-4df5-b0b0-d542a1ebe0dc.jpg)
+
 
 # FUNCTION CLUSTERING
 ![Screenshot_1](https://user-images.githubusercontent.com/120085048/209631552-14acf079-d1ee-46b3-9326-06d1fe8a4601.png)
