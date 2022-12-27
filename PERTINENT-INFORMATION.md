@@ -16,7 +16,7 @@
 # XY PLOTTER DRAWING BOT [1957]
 |Sl.No|ELECTRONIC AND MECHANICAL COMPONENTS|MECHANISM OR WORKING PRINCIPLE IDENTIFIED|LINKS|
 |-----|--------|------|----------|
-03|Nema 17 Stepper Motors, Linear Rod for X Axis and Y axis, Threaded Rod, LM8UU Bearings, Servo Sg90,GT2 Pulley, 16 teeth,2000mm GT2 belt, Arduino Uno, CNC Shield| The Pen holder can move in X and Y axis on the XY plotter and according to the input program provided it creates the pattern.|https://youtu.be/u26Wt8eY5zc|
+03|Nema 17 Stepper Motors, Linear Rod for X Axis and Y axis, Threaded Rod, LM8UU Bearings, Servo Sg90,GT2 Pulley, 16 teeth,2000mm GT2 belt, Arduino Uno, CNC Shield| The Pen holder can move in X and Y axis, The two motors are responsible for this. The movement of pen is possible because a micro servo motor is attached to it|https://youtu.be/u26Wt8eY5zc|
 
 ![XY PLOTTER](https://i.pinimg.com/736x/c3/79/fd/c379fdd2073ffa9d68e619d79a20d406.jpg)
 
