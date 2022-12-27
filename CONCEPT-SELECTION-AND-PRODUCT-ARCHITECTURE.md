@@ -21,12 +21,14 @@
 
 # SELECTED DESIGN
 # FUNCTION CLUSTERING
+![Screenshot_1](https://user-images.githubusercontent.com/120085048/209631552-14acf079-d1ee-46b3-9326-06d1fe8a4601.png)
+
 # SUBSYSTEM LIST
 |Sl NO|Subsystem|
 |-|-|
-|1||
-|2||
-|3||
+|1|Drawing Unit|
+|2|Pen holding unit|
+|3|Indicating unit|
 
 # INTERACTION DETAILS
 
