@@ -10,3 +10,16 @@
 |03|TURN ON SYSTEM|![](https://m.media-amazon.com/images/I/61SzUtPsi2L._SX522_.jpg)|![](https://4.imimg.com/data4/KJ/AA/MY-549415/electric-switch-button-500x500.jpg)|![](https://rukminim1.flixcart.com/image/416/416/k8t3jbk0/electronic-hobby-kit/z/k/h/small-mini-boat-on-off-rocker-switch-snap-in-2-pin-red-plastic-original-imafqpyvfchyzzak.jpeg?q=70)|![](https://5.imimg.com/data5/SS/RG/AF/SELLER-6801709/toggle-switches-500x500.jpg)|
 |04|COMPLETION INDICATION|![](https://www.shutterstock.com/image-photo/set-five-colored-led-light-260nw-1201306084.jpg)|![](https://m.media-amazon.com/images/I/612HbjdQt1L._SX522_.jpg)|![](https://5.imimg.com/data5/MU/MN/MY-25117786/16x2-lcd-display-green-500x500.jpg)|
 |05|SENSOR FOR PAPER|![](https://robu.in/wp-content/uploads/2016/01/IR-sensor-Module-2.jpg)|![](https://m.media-amazon.com/images/I/71ZGmkE-cDL._SL1500_.jpg)|![](https://5.imimg.com/data5/SELLER/Default/2022/9/GL/EG/TO/1968074/ultrasonic-sensor-500x500.jpg)|![](https://m.media-amazon.com/images/I/41Vf3TV1yaL._SX342_.jpg)|
+
+# CONCEPT 1
+![WhatsApp Image 2022-12-27 at 13 30 45](https://user-images.githubusercontent.com/120085048/209633719-bfdcc65e-090a-4318-870f-9febce2fd691.jpg)
+
+# CONCEPT 2
+![WhatsApp Image 2022-12-27 at 13 24 15](https://user-images.githubusercontent.com/120085048/209633849-846f7002-2247-46b1-86a2-21c377743421.jpg)
+
+# CONCEPT 3
+![WhatsApp Image 2022-12-27 at 13 30 44](https://user-images.githubusercontent.com/120085048/209633890-c33ec426-f192-4595-98a3-6219fa3b4a8e.jpg)
+
+# CONCEPT 4
+![WhatsApp Image 2022-12-27 at 13 30 44](https://user-images.githubusercontent.com/120085048/209633937-a74e478f-b429-4168-b256-75c55b4a9613.jpg)
+
