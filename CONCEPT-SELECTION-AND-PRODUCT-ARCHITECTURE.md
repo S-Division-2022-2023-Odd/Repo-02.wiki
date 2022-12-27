@@ -20,9 +20,7 @@
 ||Total Score||||||
 
 # SELECTED DESIGN
-
-#FUNCTION CLUSTERING
-
+# FUNCTION CLUSTERING
 # SUBSYSTEM LIST
 |Sl NO|Subsystem|
 |-|-|
