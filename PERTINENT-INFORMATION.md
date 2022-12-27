@@ -25,5 +25,8 @@
 |-----|--------|------|----------|
 04|Wooden Board, DC motor, Screws and Nuts for Pen holder, Drive Gear, Wooden crank and rocker|Gear Wheel Mechanism, DC motor is used for rotatary motion which is connected to a driving wheel through which board rotates and the pattern is drawn.|https://youtu.be/X5uZ6JwmTbc|
 
+![cycloid-drawing-machine-higher_1_22dd3a2ccc65cf3b421d530878b19109](https://user-images.githubusercontent.com/120085048/209633511-7ca6cafa-41f6-4c4b-b41f-13ee4eba2f6e.jpg)
+
+
 
 
