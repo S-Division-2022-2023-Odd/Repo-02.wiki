@@ -20,5 +20,10 @@
 
 ![XY PLOTTER](https://i.pinimg.com/736x/c3/79/fd/c379fdd2073ffa9d68e619d79a20d406.jpg)
 
+# CYCLOID DRAWING BOT [1958]
+|Sl.No|ELECTRONIC AND MECHANICAL COMPONENTS|MECHANISM OR WORKING PRINCIPLE IDENTIFIED|LINKS|
+|-----|--------|------|----------|
+04|Wooden Board, DC motor, Screws and Nuts for Pen holder, Drive Gear, Wooden crank and rocker|Gear Wheel Mechanism, DC motor is used for rotatary motion which is connected to a driving wheel through which board rotates and the pattern is drawn.|https://youtu.be/X5uZ6JwmTbc|
+
 
 
