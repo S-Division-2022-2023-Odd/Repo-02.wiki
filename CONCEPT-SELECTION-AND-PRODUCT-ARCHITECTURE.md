@@ -18,3 +18,18 @@
 ||Positive Score||||||
 ||Negative Score||||||
 ||Total Score||||||
+
+# SELECTED DESIGN
+
+#FUNCTION CLUSTERING
+
+# SUBSYSTEM LIST
+|Sl NO|Subsystem|
+|-|-|
+|1||
+|2||
+|3||
+
+# INTERACTION DETAILS
+
+
