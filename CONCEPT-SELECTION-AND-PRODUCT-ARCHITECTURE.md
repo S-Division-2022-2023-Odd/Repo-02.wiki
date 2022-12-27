@@ -15,9 +15,10 @@
 |3|Portability|6|Datum|+|-|0|
 |4|Use of standard parts|5|Datum|-|-|0|
 |5|Cost|3|Datum|-|-|-|
-||Positive Score||0||||
-||Negative Score||0||||
-||Total Score||0||||
+||Positive Score||0|6|8|13|
+||Negative Score||0|-8|-14|3|
+||Total Score||0|2|-6|10|
+
 
 # SELECTED DESIGN
 ![WhatsApp Image 2022-12-27 at 13 30 44](https://user-images.githubusercontent.com/120085048/209633996-5dbb9dd4-7c32-49df-8fcc-6f262f28f6cf.jpg)
